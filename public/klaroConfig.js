@@ -3,8 +3,8 @@ window.klaroConfig = {
   cookieName: "klaro-i18n",
   lang: "en",
   acceptAll: true,
-  default: true,
-  hideDeclineAll: true,
+  default: false,
+  hideDeclineAll: false,
   translations: {
     zz: {
       privacyPolicyUrl: "https://blog.liorp.dev/terms/",

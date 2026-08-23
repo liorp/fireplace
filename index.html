@@ -1,41 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#6419E6" />
+    <meta name="theme-color" content="#f97316" />
 
-    <meta property="og:title" content="FIREPLACE" />
-    <meta name="description" content="Find out where you can FIRE!" />
+    <title>FIREPLACE — where in the world can you retire early?</title>
+    <meta
+      name="description"
+      content="Enter your net worth and see every country where you could retire today, on 2026 cost-of-living data. Runs entirely in your browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="FIREPLACE — where can you retire early?" />
+    <meta
+      property="og:description"
+      content="Enter your net worth and see every country where you could retire today, on 2026 cost-of-living data."
+    />
     <meta property="og:url" content="https://fireplace.liorp.dev/" />
-    <meta property="og:description" content="Find out where you can FIRE!" />
-    <meta property="og:image" content="/icons/favicon.png" />
-    <meta name="theme-color" content="#9266cc" />
+    <meta property="og:image" content="https://fireplace.liorp.dev/icons/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/icons/favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
 
-    <link rel="icon" href="/icons/favicon.ico" />
+    <!-- shadcn-solid keys dark mode off data-kb-theme; follow the OS before first paint. -->
+    <script>
+      document.documentElement.dataset.kbTheme = matchMedia(
+        "(prefers-color-scheme: dark)",
+      ).matches
+        ? "dark"
+        : "light";
+      matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+        document.documentElement.dataset.kbTheme = e.matches ? "dark" : "light";
+      });
+    </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      rel="preconnect"
-      href="https://fonts.gstatic.com"
-      crossorigin="anonymous"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="shortcut icon" type="image/ico" href="/icons/favicon.ico" />
-
-    <script defer type="application/javascript" src="/klaroConfig.js"></script>
+    <script defer src="/klaroConfig.js"></script>
     <script
       defer
       data-config="klaroConfig"
-      type="application/javascript"
-      src="https://cdn.kiprotect.com/klaro/v0.7.9/klaro.js"
+      src="https://cdn.kiprotect.com/klaro/v0.7.21/klaro.js"
     ></script>
     <script
       type="text/plain"
@@ -43,24 +48,17 @@
       data-name="googleAnalytics"
     >
       (function loadGA() {
-          var ga = document.createElement('script')
-          ga.type = 'text/javascript'
-          ga.async = true
-          ga.src =
-              ('https:' == document.location.protocol
-                  ? 'https://www'
-                  : 'http://www') +
-              '.googletagmanager.com/gtag/js?id=G-506DZS510Q'
-          var s = document.getElementsByTagName('script')[0]
-          s.parentNode.insertBefore(ga, s)
-          window.dataLayer = window.dataLayer || []
-          function gtag() {
-              dataLayer.push(arguments)
-          }
-          gtag('js', new Date())
-
-          gtag('config', 'G-506DZS510Q')
-      })()
+        var ga = document.createElement("script");
+        ga.async = true;
+        ga.src = "https://www.googletagmanager.com/gtag/js?id=G-506DZS510Q";
+        document.head.appendChild(ga);
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+          dataLayer.push(arguments);
+        }
+        gtag("js", new Date());
+        gtag("config", "G-506DZS510Q");
+      })();
     </script>
 
     <script
@@ -68,25 +66,10 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4529248472834919"
       crossorigin="anonymous"
     ></script>
-
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/github-fork-ribbon-css/0.2.3/gh-fork-ribbon.min.css"
-    />
-
-    <title>FIREPLACE</title>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
-    <a
-      class="github-fork-ribbon"
-      href="https://github.com/liorp/fireplace/"
-      data-ribbon="Fork me on GitHub"
-      title="Fork me on GitHub"
-      >Fork me on GitHub</a
-    >
-
     <script src="/src/index.tsx" type="module"></script>
   </body>
 </html>
