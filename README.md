@@ -40,9 +40,18 @@ npm run build
 When a new year drops, re-scrape it into the same shape (`country`, `code`, `colRent`, …), and
 re-check the NYC baselines in `LIFESTYLES` (`src/fire.ts`) against Numbeo's New York page.
 
+## Stack
+
+SolidJS + Vite, Tailwind 4, and [shadcn-solid](https://shadcn-solid.com/) components
+vendored into `src/components/ui/` — copy-paste, so they are ours to edit. Analytics are
+Google Analytics gated behind a [Klaro](https://klaro.org/) consent banner; nothing fires
+before consent.
+
 ## Credits
 
 Map: [svgMap](https://github.com/StephanWagner/svgMap) by Stephan Wagner.
+Components: [shadcn-solid](https://github.com/hngngn/shadcn-solid), the SolidJS port of
+[shadcn/ui](https://ui.shadcn.com/).
 Data: [Numbeo](https://www.numbeo.com/).
 Favicon: Twemoji `1f525.svg`, © 2020 Twitter Inc. and contributors,
 [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
