@@ -1,0 +1,1552 @@
+[
+ {
+  "country": "Afghanistan",
+  "code": "AF",
+  "colRent": 12.7,
+  "col": 21.1,
+  "rent": 2.3,
+  "groceries": 18.2,
+  "restaurant": 15.1,
+  "purchasingPower": 40.6
+ },
+ {
+  "country": "Albania",
+  "code": "AL",
+  "colRent": 31.7,
+  "col": 45.8,
+  "rent": 14.1,
+  "groceries": 46.2,
+  "restaurant": 43.5,
+  "purchasingPower": 45.6
+ },
+ {
+  "country": "Algeria",
+  "code": "DZ",
+  "colRent": 17.1,
+  "col": 28,
+  "rent": 3.5,
+  "groceries": 37.2,
+  "restaurant": 16.5,
+  "purchasingPower": 36.3
+ },
+ {
+  "country": "Andorra",
+  "code": "AD",
+  "colRent": 45.2,
+  "col": 55.1,
+  "rent": 32.8,
+  "groceries": 51.4,
+  "restaurant": 56.1,
+  "purchasingPower": 126.1
+ },
+ {
+  "country": "Angola",
+  "code": "AO",
+  "colRent": 34.5,
+  "col": 42.3,
+  "rent": 24.8,
+  "groceries": 39.2,
+  "restaurant": 35,
+  "purchasingPower": 200.8
+ },
+ {
+  "country": "Argentina",
+  "code": "AR",
+  "colRent": 28.3,
+  "col": 41.3,
+  "rent": 12.1,
+  "groceries": 41.1,
+  "restaurant": 47.9,
+  "purchasingPower": 47.5
+ },
+ {
+  "country": "Armenia",
+  "code": "AM",
+  "colRent": 29.5,
+  "col": 40.9,
+  "rent": 15.2,
+  "groceries": 36.1,
+  "restaurant": 40.3,
+  "purchasingPower": 41.4
+ },
+ {
+  "country": "Australia",
+  "code": "AU",
+  "colRent": 52.7,
+  "col": 67.9,
+  "rent": 33.7,
+  "groceries": 76.5,
+  "restaurant": 65.6,
+  "purchasingPower": 137.3
+ },
+ {
+  "country": "Austria",
+  "code": "AT",
+  "colRent": 50.7,
+  "col": 71.3,
+  "rent": 25.1,
+  "groceries": 72.6,
+  "restaurant": 71.5,
+  "purchasingPower": 120
+ },
+ {
+  "country": "Azerbaijan",
+  "code": "AZ",
+  "colRent": 21.3,
+  "col": 30.7,
+  "rent": 9.7,
+  "groceries": 29.2,
+  "restaurant": 35.3,
+  "purchasingPower": 40.3
+ },
+ {
+  "country": "Bahamas",
+  "code": "BS",
+  "colRent": 77.1,
+  "col": 98.8,
+  "rent": 50.2,
+  "groceries": 100.9,
+  "restaurant": 109,
+  "purchasingPower": 57.1
+ },
+ {
+  "country": "Bahrain",
+  "code": "BH",
+  "colRent": 35.9,
+  "col": 47.6,
+  "rent": 21.4,
+  "groceries": 45.2,
+  "restaurant": 47,
+  "purchasingPower": 119.3
+ },
+ {
+  "country": "Bangladesh",
+  "code": "BD",
+  "colRent": 13.8,
+  "col": 22.8,
+  "rent": 2.6,
+  "groceries": 26.8,
+  "restaurant": 17.5,
+  "purchasingPower": 34.6
+ },
+ {
+  "country": "Belarus",
+  "code": "BY",
+  "colRent": 21.5,
+  "col": 30.5,
+  "rent": 10.3,
+  "groceries": 30.8,
+  "restaurant": 33.3,
+  "purchasingPower": 63.9
+ },
+ {
+  "country": "Belgium",
+  "code": "BE",
+  "colRent": 48.6,
+  "col": 68.6,
+  "rent": 23.8,
+  "groceries": 66.4,
+  "restaurant": 80.7,
+  "purchasingPower": 124.2
+ },
+ {
+  "country": "Belize",
+  "code": "BZ",
+  "colRent": 32,
+  "col": 46.9,
+  "rent": 13.6,
+  "groceries": 52.6,
+  "restaurant": 39.3,
+  "purchasingPower": 67.6
+ },
+ {
+  "country": "Bermuda",
+  "code": "BM",
+  "colRent": 123.5,
+  "col": 135.8,
+  "rent": 108.2,
+  "groceries": 143.4,
+  "restaurant": 147.5,
+  "purchasingPower": 101.3
+ },
+ {
+  "country": "Bolivia",
+  "code": "BO",
+  "colRent": 19,
+  "col": 27.3,
+  "rent": 8.6,
+  "groceries": 28.4,
+  "restaurant": 22.2,
+  "purchasingPower": 43.6
+ },
+ {
+  "country": "Bosnia And Herzegovina",
+  "code": "BA",
+  "colRent": 25,
+  "col": 38.7,
+  "rent": 8.1,
+  "groceries": 39,
+  "restaurant": 32.1,
+  "purchasingPower": 66.9
+ },
+ {
+  "country": "Botswana",
+  "code": "BW",
+  "colRent": 21,
+  "col": 32.6,
+  "rent": 6.6,
+  "groceries": 31.7,
+  "restaurant": 30.2,
+  "purchasingPower": 78.8
+ },
+ {
+  "country": "Brazil",
+  "code": "BR",
+  "colRent": 20.5,
+  "col": 30.1,
+  "rent": 8.5,
+  "groceries": 30,
+  "restaurant": 26,
+  "purchasingPower": 46.1
+ },
+ {
+  "country": "Brunei",
+  "code": "BN",
+  "colRent": 33.6,
+  "col": 48.2,
+  "rent": 15.5,
+  "groceries": 66.1,
+  "restaurant": 33.3,
+  "purchasingPower": 134.4
+ },
+ {
+  "country": "Bulgaria",
+  "code": "BG",
+  "colRent": 28,
+  "col": 41.6,
+  "rent": 11.1,
+  "groceries": 42.6,
+  "restaurant": 42.6,
+  "purchasingPower": 84.1
+ },
+ {
+  "country": "Cambodia",
+  "code": "KH",
+  "colRent": 23.7,
+  "col": 34.8,
+  "rent": 10,
+  "groceries": 41.6,
+  "restaurant": 25.4,
+  "purchasingPower": 22.7
+ },
+ {
+  "country": "Cameroon",
+  "code": "CM",
+  "colRent": 31.1,
+  "col": 40.7,
+  "rent": 19.1,
+  "groceries": 37.8,
+  "restaurant": 45.5,
+  "purchasingPower": 10.5
+ },
+ {
+  "country": "Canada",
+  "code": "CA",
+  "colRent": 48.9,
+  "col": 63,
+  "rent": 31.5,
+  "groceries": 69.6,
+  "restaurant": 64.1,
+  "purchasingPower": 119.4
+ },
+ {
+  "country": "Cape Verde",
+  "code": "CV",
+  "colRent": 29.6,
+  "col": 46.3,
+  "rent": 8.8,
+  "groceries": 57.2,
+  "restaurant": 35.6,
+  "purchasingPower": 21.3
+ },
+ {
+  "country": "Cayman Islands",
+  "code": "KY",
+  "colRent": 97.9,
+  "col": 115.6,
+  "rent": 76.1,
+  "groceries": 124,
+  "restaurant": 101.5,
+  "purchasingPower": 149.6
+ },
+ {
+  "country": "Chile",
+  "code": "CL",
+  "colRent": 26.8,
+  "col": 39,
+  "rent": 11.6,
+  "groceries": 42.1,
+  "restaurant": 39.7,
+  "purchasingPower": 52.8
+ },
+ {
+  "country": "China",
+  "code": "CN",
+  "colRent": 21.5,
+  "col": 30.5,
+  "rent": 10.4,
+  "groceries": 34.7,
+  "restaurant": 21,
+  "purchasingPower": 94
+ },
+ {
+  "country": "Colombia",
+  "code": "CO",
+  "colRent": 22.4,
+  "col": 31.7,
+  "rent": 10.9,
+  "groceries": 32.8,
+  "restaurant": 27,
+  "purchasingPower": 39.9
+ },
+ {
+  "country": "Costa Rica",
+  "code": "CR",
+  "colRent": 38.3,
+  "col": 52.9,
+  "rent": 20.3,
+  "groceries": 59.2,
+  "restaurant": 47.5,
+  "purchasingPower": 49.5
+ },
+ {
+  "country": "Croatia",
+  "code": "HR",
+  "colRent": 37.1,
+  "col": 52.4,
+  "rent": 18,
+  "groceries": 48.9,
+  "restaurant": 55.3,
+  "purchasingPower": 86.5
+ },
+ {
+  "country": "Cuba",
+  "code": "CU",
+  "colRent": 28.3,
+  "col": 41.8,
+  "rent": 11.4,
+  "groceries": 41.2,
+  "restaurant": 26.3,
+  "purchasingPower": 2.4
+ },
+ {
+  "country": "Cyprus",
+  "code": "CY",
+  "colRent": 44.6,
+  "col": 58.8,
+  "rent": 26.9,
+  "groceries": 54.5,
+  "restaurant": 60.9,
+  "purchasingPower": 87.7
+ },
+ {
+  "country": "Czech Republic",
+  "code": "CZ",
+  "colRent": 38.6,
+  "col": 53,
+  "rent": 20.7,
+  "groceries": 50.5,
+  "restaurant": 43.1,
+  "purchasingPower": 91.4
+ },
+ {
+  "country": "Democratic Republic of the Congo",
+  "code": "CD",
+  "colRent": 42.4,
+  "col": 50.2,
+  "rent": 32.8,
+  "groceries": 48,
+  "restaurant": 66.1,
+  "purchasingPower": 26.3
+ },
+ {
+  "country": "Denmark",
+  "code": "DK",
+  "colRent": 56.6,
+  "col": 78.9,
+  "rent": 28.9,
+  "groceries": 72.7,
+  "restaurant": 93.7,
+  "purchasingPower": 146.6
+ },
+ {
+  "country": "Dominican Republic",
+  "code": "DO",
+  "colRent": 27.4,
+  "col": 38.2,
+  "rent": 14,
+  "groceries": 38.9,
+  "restaurant": 35.9,
+  "purchasingPower": 38.6
+ },
+ {
+  "country": "Ecuador",
+  "code": "EC",
+  "colRent": 21,
+  "col": 30.9,
+  "rent": 8.7,
+  "groceries": 33.8,
+  "restaurant": 27,
+  "purchasingPower": 48.4
+ },
+ {
+  "country": "Egypt",
+  "code": "EG",
+  "colRent": 13.8,
+  "col": 21.6,
+  "rent": 4,
+  "groceries": 22.2,
+  "restaurant": 20.1,
+  "purchasingPower": 21.8
+ },
+ {
+  "country": "El Salvador",
+  "code": "SV",
+  "colRent": 29.4,
+  "col": 39.6,
+  "rent": 16.6,
+  "groceries": 42.5,
+  "restaurant": 34.4,
+  "purchasingPower": 32.1
+ },
+ {
+  "country": "Estonia",
+  "code": "EE",
+  "colRent": 40.5,
+  "col": 59.7,
+  "rent": 16.7,
+  "groceries": 54.1,
+  "restaurant": 64.9,
+  "purchasingPower": 88.3
+ },
+ {
+  "country": "Ethiopia",
+  "code": "ET",
+  "colRent": 31.3,
+  "col": 41.8,
+  "rent": 18.3,
+  "groceries": 44.5,
+  "restaurant": 22.9,
+  "purchasingPower": 12.5
+ },
+ {
+  "country": "Fiji",
+  "code": "FJ",
+  "colRent": 26.7,
+  "col": 34.3,
+  "rent": 17.2,
+  "groceries": 43.3,
+  "restaurant": 32.5,
+  "purchasingPower": 59.9
+ },
+ {
+  "country": "Finland",
+  "code": "FI",
+  "colRent": 48,
+  "col": 69,
+  "rent": 21.9,
+  "groceries": 68.7,
+  "restaurant": 74.1,
+  "purchasingPower": 129.4
+ },
+ {
+  "country": "France",
+  "code": "FR",
+  "colRent": 47.5,
+  "col": 67.7,
+  "rent": 22.3,
+  "groceries": 73.2,
+  "restaurant": 66.2,
+  "purchasingPower": 118.5
+ },
+ {
+  "country": "Georgia",
+  "code": "GE",
+  "colRent": 24,
+  "col": 33.1,
+  "rent": 12.7,
+  "groceries": 32.3,
+  "restaurant": 36.2,
+  "purchasingPower": 43
+ },
+ {
+  "country": "Germany",
+  "code": "DE",
+  "colRent": 49,
+  "col": 68.7,
+  "rent": 24.6,
+  "groceries": 64.9,
+  "restaurant": 66.9,
+  "purchasingPower": 138.3
+ },
+ {
+  "country": "Ghana",
+  "code": "GH",
+  "colRent": 23.7,
+  "col": 33.9,
+  "rent": 10.9,
+  "groceries": 37,
+  "restaurant": 35.2,
+  "purchasingPower": 18.1
+ },
+ {
+  "country": "Gibraltar",
+  "code": "GI",
+  "colRent": 63.9,
+  "col": 70.3,
+  "rent": 56,
+  "groceries": 60.8,
+  "restaurant": 78.7,
+  "purchasingPower": 86.1
+ },
+ {
+  "country": "Greece",
+  "code": "GR",
+  "colRent": 36,
+  "col": 54,
+  "rent": 13.7,
+  "groceries": 51,
+  "restaurant": 59.2,
+  "purchasingPower": 64.1
+ },
+ {
+  "country": "Grenada",
+  "code": "GD",
+  "colRent": 49.4,
+  "col": 76.4,
+  "rent": 15.8,
+  "groceries": 68.9,
+  "restaurant": 53.5,
+  "purchasingPower": 34.6
+ },
+ {
+  "country": "Guatemala",
+  "code": "GT",
+  "colRent": 29.5,
+  "col": 40.4,
+  "rent": 16,
+  "groceries": 45.1,
+  "restaurant": 38.8,
+  "purchasingPower": 37.8
+ },
+ {
+  "country": "Guernsey",
+  "code": "GG",
+  "colRent": 65.3,
+  "col": 73.4,
+  "rent": 55.3,
+  "groceries": 77.9,
+  "restaurant": 71.2,
+  "purchasingPower": 132.8
+ },
+ {
+  "country": "Guyana",
+  "code": "GY",
+  "colRent": 39,
+  "col": 50.4,
+  "rent": 24.8,
+  "groceries": 62.6,
+  "restaurant": 53.8,
+  "purchasingPower": 52.1
+ },
+ {
+  "country": "Honduras",
+  "code": "HN",
+  "colRent": 25.7,
+  "col": 36.6,
+  "rent": 12.1,
+  "groceries": 39.8,
+  "restaurant": 34.1,
+  "purchasingPower": 41.3
+ },
+ {
+  "country": "Hong Kong",
+  "code": "HK",
+  "colRent": 69.8,
+  "col": 75.2,
+  "rent": 63.1,
+  "groceries": 75.1,
+  "restaurant": 51.1,
+  "purchasingPower": 91.6
+ },
+ {
+  "country": "Hungary",
+  "code": "HU",
+  "colRent": 32.3,
+  "col": 46.9,
+  "rent": 14.1,
+  "groceries": 45.4,
+  "restaurant": 44.7,
+  "purchasingPower": 78.4
+ },
+ {
+  "country": "Iceland",
+  "code": "IS",
+  "colRent": 75.9,
+  "col": 97.2,
+  "rent": 49.5,
+  "groceries": 104.5,
+  "restaurant": 104.9,
+  "purchasingPower": 113.7
+ },
+ {
+  "country": "India",
+  "code": "IN",
+  "colRent": 12.4,
+  "col": 18.9,
+  "rent": 4.3,
+  "groceries": 21.6,
+  "restaurant": 15.6,
+  "purchasingPower": 76.4
+ },
+ {
+  "country": "Indonesia",
+  "code": "ID",
+  "colRent": 18.5,
+  "col": 26.1,
+  "rent": 9.1,
+  "groceries": 33.6,
+  "restaurant": 15.3,
+  "purchasingPower": 29.3
+ },
+ {
+  "country": "Iran",
+  "code": "IR",
+  "colRent": 16.2,
+  "col": 22.8,
+  "rent": 8,
+  "groceries": 20.7,
+  "restaurant": 16.2,
+  "purchasingPower": 30.3
+ },
+ {
+  "country": "Iraq",
+  "code": "IQ",
+  "colRent": 19,
+  "col": 28.4,
+  "rent": 7.3,
+  "groceries": 28.1,
+  "restaurant": 25.5,
+  "purchasingPower": 58
+ },
+ {
+  "country": "Ireland",
+  "code": "IE",
+  "colRent": 58.7,
+  "col": 70.6,
+  "rent": 43.8,
+  "groceries": 68.8,
+  "restaurant": 76.6,
+  "purchasingPower": 114.4
+ },
+ {
+  "country": "Isle Of Man",
+  "code": "IM",
+  "colRent": 55.7,
+  "col": 74.7,
+  "rent": 32,
+  "groceries": 65.3,
+  "restaurant": 91.8,
+  "purchasingPower": 116.6
+ },
+ {
+  "country": "Israel",
+  "code": "IL",
+  "colRent": 58,
+  "col": 79.7,
+  "rent": 31.2,
+  "groceries": 74,
+  "restaurant": 89.9,
+  "purchasingPower": 119.6
+ },
+ {
+  "country": "Italy",
+  "code": "IT",
+  "colRent": 43.1,
+  "col": 61.4,
+  "rent": 20.5,
+  "groceries": 62.7,
+  "restaurant": 64.7,
+  "purchasingPower": 89.2
+ },
+ {
+  "country": "Ivory Coast",
+  "code": "CI",
+  "colRent": 34.5,
+  "col": 44.8,
+  "rent": 21.8,
+  "groceries": 41.3,
+  "restaurant": 39.1,
+  "purchasingPower": 12.7
+ },
+ {
+  "country": "Jamaica",
+  "code": "JM",
+  "colRent": 38.7,
+  "col": 54.5,
+  "rent": 19.2,
+  "groceries": 63.5,
+  "restaurant": 46.8,
+  "purchasingPower": 35.4
+ },
+ {
+  "country": "Japan",
+  "code": "JP",
+  "colRent": 32.8,
+  "col": 47.5,
+  "rent": 14.7,
+  "groceries": 56.8,
+  "restaurant": 30.3,
+  "purchasingPower": 118.3
+ },
+ {
+  "country": "Jersey",
+  "code": "JE",
+  "colRent": 72.5,
+  "col": 88.7,
+  "rent": 52.4,
+  "groceries": 79,
+  "restaurant": 102.3,
+  "purchasingPower": 103.4
+ },
+ {
+  "country": "Jordan",
+  "code": "JO",
+  "colRent": 25.3,
+  "col": 39.4,
+  "rent": 7.9,
+  "groceries": 36.3,
+  "restaurant": 40.7,
+  "purchasingPower": 54.3
+ },
+ {
+  "country": "Kazakhstan",
+  "code": "KZ",
+  "colRent": 21.4,
+  "col": 29.8,
+  "rent": 10.9,
+  "groceries": 30,
+  "restaurant": 31.2,
+  "purchasingPower": 55.3
+ },
+ {
+  "country": "Kenya",
+  "code": "KE",
+  "colRent": 19.5,
+  "col": 28.9,
+  "rent": 7.8,
+  "groceries": 30.4,
+  "restaurant": 25.9,
+  "purchasingPower": 35.9
+ },
+ {
+  "country": "Kosovo (Disputed Territory)",
+  "code": "XK",
+  "colRent": 19.5,
+  "col": 29.1,
+  "rent": 7.6,
+  "groceries": 30.8,
+  "restaurant": 24.2,
+  "purchasingPower": 60.5
+ },
+ {
+  "country": "Kuwait",
+  "code": "KW",
+  "colRent": 33.3,
+  "col": 42.5,
+  "rent": 22,
+  "groceries": 35.8,
+  "restaurant": 43.4,
+  "purchasingPower": 176.6
+ },
+ {
+  "country": "Kyrgyzstan",
+  "code": "KG",
+  "colRent": 20.4,
+  "col": 27.3,
+  "rent": 12,
+  "groceries": 27.6,
+  "restaurant": 23.6,
+  "purchasingPower": 40.6
+ },
+ {
+  "country": "Latvia",
+  "code": "LV",
+  "colRent": 34.3,
+  "col": 52.3,
+  "rent": 11.9,
+  "groceries": 47.5,
+  "restaurant": 54.6,
+  "purchasingPower": 77.7
+ },
+ {
+  "country": "Lebanon",
+  "code": "LB",
+  "colRent": 29.5,
+  "col": 41.7,
+  "rent": 14.3,
+  "groceries": 34.4,
+  "restaurant": 44.2,
+  "purchasingPower": 37.4
+ },
+ {
+  "country": "Libya",
+  "code": "LY",
+  "colRent": 12.3,
+  "col": 18.3,
+  "rent": 4.9,
+  "groceries": 22.8,
+  "restaurant": 12.4,
+  "purchasingPower": 51.1
+ },
+ {
+  "country": "Lithuania",
+  "code": "LT",
+  "colRent": 35.3,
+  "col": 51.2,
+  "rent": 15.6,
+  "groceries": 46.3,
+  "restaurant": 56.3,
+  "purchasingPower": 87.6
+ },
+ {
+  "country": "Luxembourg",
+  "code": "LU",
+  "colRent": 65.2,
+  "col": 78,
+  "rent": 49.3,
+  "groceries": 77.7,
+  "restaurant": 83.3,
+  "purchasingPower": 160.5
+ },
+ {
+  "country": "Macao",
+  "code": "MO",
+  "colRent": 46.3,
+  "col": 60.5,
+  "rent": 28.5,
+  "groceries": 67.5,
+  "restaurant": 44.3,
+  "purchasingPower": 85.4
+ },
+ {
+  "country": "Madagascar",
+  "code": "MG",
+  "colRent": 15.8,
+  "col": 22.5,
+  "rent": 7.4,
+  "groceries": 23.8,
+  "restaurant": 15.4,
+  "purchasingPower": 13.7
+ },
+ {
+  "country": "Malaysia",
+  "code": "MY",
+  "colRent": 22.9,
+  "col": 34,
+  "rent": 9.2,
+  "groceries": 42,
+  "restaurant": 25.2,
+  "purchasingPower": 80.1
+ },
+ {
+  "country": "Maldives",
+  "code": "MV",
+  "colRent": 38.1,
+  "col": 48.9,
+  "rent": 24.6,
+  "groceries": 52.7,
+  "restaurant": 42.9,
+  "purchasingPower": 46.2
+ },
+ {
+  "country": "Malta",
+  "code": "MT",
+  "colRent": 44.1,
+  "col": 56.8,
+  "rent": 28.2,
+  "groceries": 55.9,
+  "restaurant": 64.1,
+  "purchasingPower": 81.1
+ },
+ {
+  "country": "Mauritius",
+  "code": "MU",
+  "colRent": 26.1,
+  "col": 38.3,
+  "rent": 10.9,
+  "groceries": 41.1,
+  "restaurant": 32.5,
+  "purchasingPower": 55.1
+ },
+ {
+  "country": "Mexico",
+  "code": "MX",
+  "colRent": 31.5,
+  "col": 42.6,
+  "rent": 17.8,
+  "groceries": 46.6,
+  "restaurant": 43.6,
+  "purchasingPower": 48.4
+ },
+ {
+  "country": "Moldova",
+  "code": "MD",
+  "colRent": 26.4,
+  "col": 35.8,
+  "rent": 14.7,
+  "groceries": 33.6,
+  "restaurant": 32.5,
+  "purchasingPower": 54.1
+ },
+ {
+  "country": "Mongolia",
+  "code": "MN",
+  "colRent": 25.1,
+  "col": 31.4,
+  "rent": 17.3,
+  "groceries": 35.5,
+  "restaurant": 24.7,
+  "purchasingPower": 43
+ },
+ {
+  "country": "Montenegro",
+  "code": "ME",
+  "colRent": 31,
+  "col": 42.7,
+  "rent": 16.6,
+  "groceries": 40.5,
+  "restaurant": 44.8,
+  "purchasingPower": 65.1
+ },
+ {
+  "country": "Morocco",
+  "code": "MA",
+  "colRent": 21.1,
+  "col": 31.4,
+  "rent": 8.3,
+  "groceries": 33,
+  "restaurant": 25,
+  "purchasingPower": 45.6
+ },
+ {
+  "country": "Mozambique",
+  "code": "MZ",
+  "colRent": 25.9,
+  "col": 36.9,
+  "rent": 12.2,
+  "groceries": 34.1,
+  "restaurant": 35.1,
+  "purchasingPower": 30.9
+ },
+ {
+  "country": "Myanmar",
+  "code": "MM",
+  "colRent": 26,
+  "col": 38,
+  "rent": 11.1,
+  "groceries": 38.2,
+  "restaurant": 16.3,
+  "purchasingPower": 19.8
+ },
+ {
+  "country": "Namibia",
+  "code": "NA",
+  "colRent": 26.4,
+  "col": 36.3,
+  "rent": 14.2,
+  "groceries": 37.8,
+  "restaurant": 29.6,
+  "purchasingPower": 73.4
+ },
+ {
+  "country": "Nepal",
+  "code": "NP",
+  "colRent": 13.8,
+  "col": 22.6,
+  "rent": 2.9,
+  "groceries": 23.2,
+  "restaurant": 17.4,
+  "purchasingPower": 29.4
+ },
+ {
+  "country": "Netherlands",
+  "code": "NL",
+  "colRent": 57.9,
+  "col": 73.4,
+  "rent": 38.7,
+  "groceries": 66.9,
+  "restaurant": 81.6,
+  "purchasingPower": 131.9
+ },
+ {
+  "country": "New Zealand",
+  "code": "NZ",
+  "colRent": 45,
+  "col": 60.3,
+  "rent": 26.2,
+  "groceries": 65.4,
+  "restaurant": 59.3,
+  "purchasingPower": 123.8
+ },
+ {
+  "country": "Nicaragua",
+  "code": "NI",
+  "colRent": 22.5,
+  "col": 34.2,
+  "rent": 7.9,
+  "groceries": 41.6,
+  "restaurant": 26,
+  "purchasingPower": 26.2
+ },
+ {
+  "country": "Nigeria",
+  "code": "NG",
+  "colRent": 25.5,
+  "col": 27.7,
+  "rent": 22.8,
+  "groceries": 31.4,
+  "restaurant": 21,
+  "purchasingPower": 8.3
+ },
+ {
+  "country": "North Macedonia",
+  "code": "MK",
+  "colRent": 23.2,
+  "col": 35.5,
+  "rent": 7.9,
+  "groceries": 34.9,
+  "restaurant": 29.1,
+  "purchasingPower": 64.9
+ },
+ {
+  "country": "Norway",
+  "code": "NO",
+  "colRent": 59.4,
+  "col": 83.7,
+  "rent": 29.2,
+  "groceries": 85.4,
+  "restaurant": 88.6,
+  "purchasingPower": 124.7
+ },
+ {
+  "country": "Oman",
+  "code": "OM",
+  "colRent": 30,
+  "col": 43.6,
+  "rent": 13.2,
+  "groceries": 42.4,
+  "restaurant": 41.8,
+  "purchasingPower": 152.7
+ },
+ {
+  "country": "Pakistan",
+  "code": "PK",
+  "colRent": 12.4,
+  "col": 19.6,
+  "rent": 3.4,
+  "groceries": 18.2,
+  "restaurant": 17.2,
+  "purchasingPower": 29.5
+ },
+ {
+  "country": "Palestine",
+  "code": "PS",
+  "colRent": 30.9,
+  "col": 48.1,
+  "rent": 9.6,
+  "groceries": 49.8,
+  "restaurant": 38.8,
+  "purchasingPower": 49
+ },
+ {
+  "country": "Panama",
+  "code": "PA",
+  "colRent": 35.6,
+  "col": 45.5,
+  "rent": 23.2,
+  "groceries": 51.3,
+  "restaurant": 42.9,
+  "purchasingPower": 44.2
+ },
+ {
+  "country": "Papua New Guinea",
+  "code": "PG",
+  "colRent": 39.2,
+  "col": 47.5,
+  "rent": 29,
+  "groceries": 54.1,
+  "restaurant": 34.9,
+  "purchasingPower": 20.2
+ },
+ {
+  "country": "Paraguay",
+  "code": "PY",
+  "colRent": 20.3,
+  "col": 28.5,
+  "rent": 10.2,
+  "groceries": 27.9,
+  "restaurant": 26.4,
+  "purchasingPower": 49.3
+ },
+ {
+  "country": "Peru",
+  "code": "PE",
+  "colRent": 23.6,
+  "col": 33.5,
+  "rent": 11.3,
+  "groceries": 37.7,
+  "restaurant": 28.3,
+  "purchasingPower": 48.5
+ },
+ {
+  "country": "Philippines",
+  "code": "PH",
+  "colRent": 20.2,
+  "col": 30.1,
+  "rent": 7.8,
+  "groceries": 35.4,
+  "restaurant": 19.7,
+  "purchasingPower": 33.9
+ },
+ {
+  "country": "Poland",
+  "code": "PL",
+  "colRent": 34.4,
+  "col": 47.3,
+  "rent": 18.4,
+  "groceries": 41.1,
+  "restaurant": 48.1,
+  "purchasingPower": 97.1
+ },
+ {
+  "country": "Portugal",
+  "code": "PT",
+  "colRent": 38.3,
+  "col": 48.8,
+  "rent": 25.2,
+  "groceries": 46.9,
+  "restaurant": 45.6,
+  "purchasingPower": 66.4
+ },
+ {
+  "country": "Puerto Rico",
+  "code": "PR",
+  "colRent": 44.3,
+  "col": 62.6,
+  "rent": 21.7,
+  "groceries": 67.3,
+  "restaurant": 56.4,
+  "purchasingPower": 115.9
+ },
+ {
+  "country": "Qatar",
+  "code": "QA",
+  "colRent": 45.8,
+  "col": 50.4,
+  "rent": 40,
+  "groceries": 41.6,
+  "restaurant": 55.4,
+  "purchasingPower": 153.1
+ },
+ {
+  "country": "Romania",
+  "code": "RO",
+  "colRent": 27.8,
+  "col": 40.6,
+  "rent": 12,
+  "groceries": 39,
+  "restaurant": 43.5,
+  "purchasingPower": 76.8
+ },
+ {
+  "country": "Russia",
+  "code": "RU",
+  "colRent": 25.7,
+  "col": 36.5,
+  "rent": 12.3,
+  "groceries": 35.7,
+  "restaurant": 35.4,
+  "purchasingPower": 61.6
+ },
+ {
+  "country": "Rwanda",
+  "code": "RW",
+  "colRent": 19.4,
+  "col": 25,
+  "rent": 12.4,
+  "groceries": 23.5,
+  "restaurant": 21.9,
+  "purchasingPower": 26.7
+ },
+ {
+  "country": "Saudi Arabia",
+  "code": "SA",
+  "colRent": 30.4,
+  "col": 43.9,
+  "rent": 13.5,
+  "groceries": 41.2,
+  "restaurant": 34.5,
+  "purchasingPower": 132.8
+ },
+ {
+  "country": "Senegal",
+  "code": "SN",
+  "colRent": 35.5,
+  "col": 48.5,
+  "rent": 19.3,
+  "groceries": 45,
+  "restaurant": 42.9,
+  "purchasingPower": 22.2
+ },
+ {
+  "country": "Serbia",
+  "code": "RS",
+  "colRent": 29.5,
+  "col": 42.6,
+  "rent": 13.1,
+  "groceries": 39.1,
+  "restaurant": 42.2,
+  "purchasingPower": 63.2
+ },
+ {
+  "country": "Seychelles",
+  "code": "SC",
+  "colRent": 48,
+  "col": 64.5,
+  "rent": 27.6,
+  "groceries": 74.8,
+  "restaurant": 66.2,
+  "purchasingPower": 34.3
+ },
+ {
+  "country": "Singapore",
+  "code": "SG",
+  "colRent": 81.2,
+  "col": 87.7,
+  "rent": 73.1,
+  "groceries": 77.3,
+  "restaurant": 55.5,
+  "purchasingPower": 105.5
+ },
+ {
+  "country": "Slovakia",
+  "code": "SK",
+  "colRent": 35.2,
+  "col": 49.6,
+  "rent": 17.3,
+  "groceries": 50,
+  "restaurant": 43.3,
+  "purchasingPower": 78.1
+ },
+ {
+  "country": "Slovenia",
+  "code": "SI",
+  "colRent": 39.1,
+  "col": 54.1,
+  "rent": 20.6,
+  "groceries": 52.4,
+  "restaurant": 51.3,
+  "purchasingPower": 87.5
+ },
+ {
+  "country": "Solomon Islands",
+  "code": "SB",
+  "colRent": 65.4,
+  "col": 102.3,
+  "rent": 19.5,
+  "groceries": 64.8,
+  "restaurant": 46,
+  "purchasingPower": 12.6
+ },
+ {
+  "country": "South Africa",
+  "code": "ZA",
+  "colRent": 26.4,
+  "col": 37.1,
+  "rent": 13,
+  "groceries": 32.6,
+  "restaurant": 35.6,
+  "purchasingPower": 109.2
+ },
+ {
+  "country": "South Korea",
+  "code": "KR",
+  "colRent": 41.3,
+  "col": 61.6,
+  "rent": 16.1,
+  "groceries": 77.5,
+  "restaurant": 35.8,
+  "purchasingPower": 111.5
+ },
+ {
+  "country": "Spain",
+  "code": "ES",
+  "colRent": 39,
+  "col": 51.6,
+  "rent": 23.2,
+  "groceries": 50.6,
+  "restaurant": 55.1,
+  "purchasingPower": 104.4
+ },
+ {
+  "country": "Sri Lanka",
+  "code": "LK",
+  "colRent": 22,
+  "col": 33.9,
+  "rent": 7.2,
+  "groceries": 48.1,
+  "restaurant": 24.3,
+  "purchasingPower": 19
+ },
+ {
+  "country": "Suriname",
+  "code": "SR",
+  "colRent": 28.2,
+  "col": 42.3,
+  "rent": 10.7,
+  "groceries": 51.5,
+  "restaurant": 39.9,
+  "purchasingPower": 19.3
+ },
+ {
+  "country": "Sweden",
+  "code": "SE",
+  "colRent": 47.8,
+  "col": 68,
+  "rent": 22.6,
+  "groceries": 68.4,
+  "restaurant": 70.8,
+  "purchasingPower": 133.5
+ },
+ {
+  "country": "Switzerland",
+  "code": "CH",
+  "colRent": 84.3,
+  "col": 110.7,
+  "rent": 51.5,
+  "groceries": 109.7,
+  "restaurant": 111.3,
+  "purchasingPower": 170.6
+ },
+ {
+  "country": "Syria",
+  "code": "SY",
+  "colRent": 16.1,
+  "col": 25,
+  "rent": 5.1,
+  "groceries": 27.1,
+  "restaurant": 20.1,
+  "purchasingPower": 6.2
+ },
+ {
+  "country": "Taiwan",
+  "code": "TW",
+  "colRent": 33.9,
+  "col": 49.7,
+  "rent": 14.2,
+  "groceries": 64.6,
+  "restaurant": 27.4,
+  "purchasingPower": 98.9
+ },
+ {
+  "country": "Tajikistan",
+  "code": "TJ",
+  "colRent": 19.8,
+  "col": 27.9,
+  "rent": 9.7,
+  "groceries": 35.2,
+  "restaurant": 20,
+  "purchasingPower": 39.5
+ },
+ {
+  "country": "Tanzania",
+  "code": "TZ",
+  "colRent": 18.8,
+  "col": 26.6,
+  "rent": 9,
+  "groceries": 26.6,
+  "restaurant": 21.3,
+  "purchasingPower": 26.8
+ },
+ {
+  "country": "Thailand",
+  "code": "TH",
+  "colRent": 27.2,
+  "col": 38,
+  "rent": 13.9,
+  "groceries": 44.4,
+  "restaurant": 25,
+  "purchasingPower": 45.5
+ },
+ {
+  "country": "Trinidad And Tobago",
+  "code": "TT",
+  "colRent": 35.2,
+  "col": 52,
+  "rent": 14.4,
+  "groceries": 55.3,
+  "restaurant": 47.4,
+  "purchasingPower": 48.6
+ },
+ {
+  "country": "Tunisia",
+  "code": "TN",
+  "colRent": 18.5,
+  "col": 29.1,
+  "rent": 5.3,
+  "groceries": 34.9,
+  "restaurant": 17.9,
+  "purchasingPower": 35.8
+ },
+ {
+  "country": "Turkey",
+  "code": "TR",
+  "colRent": 27.6,
+  "col": 39.2,
+  "rent": 13.3,
+  "groceries": 39.1,
+  "restaurant": 37.1,
+  "purchasingPower": 72.8
+ },
+ {
+  "country": "Uganda",
+  "code": "UG",
+  "colRent": 19.6,
+  "col": 27,
+  "rent": 10.5,
+  "groceries": 29.1,
+  "restaurant": 25.1,
+  "purchasingPower": 19.6
+ },
+ {
+  "country": "Ukraine",
+  "code": "UA",
+  "colRent": 19.2,
+  "col": 28.2,
+  "rent": 8.2,
+  "groceries": 28.8,
+  "restaurant": 25.4,
+  "purchasingPower": 50
+ },
+ {
+  "country": "United Arab Emirates",
+  "code": "AE",
+  "colRent": 48.2,
+  "col": 55.2,
+  "rent": 39.6,
+  "groceries": 44.4,
+  "restaurant": 56.5,
+  "purchasingPower": 126.4
+ },
+ {
+  "country": "United Kingdom",
+  "code": "GB",
+  "colRent": 51.9,
+  "col": 67.8,
+  "rent": 32.1,
+  "groceries": 62.8,
+  "restaurant": 72.9,
+  "purchasingPower": 122.6
+ },
+ {
+  "country": "United States",
+  "code": "US",
+  "colRent": 56.3,
+  "col": 68.8,
+  "rent": 40.7,
+  "groceries": 74,
+  "restaurant": 72.8,
+  "purchasingPower": 146
+ },
+ {
+  "country": "Uruguay",
+  "code": "UY",
+  "colRent": 37.3,
+  "col": 55.6,
+  "rent": 14.7,
+  "groceries": 55.1,
+  "restaurant": 59.6,
+  "purchasingPower": 55.1
+ },
+ {
+  "country": "Us Virgin Islands",
+  "code": "VI",
+  "colRent": 82.5,
+  "col": 111.3,
+  "rent": 46.8,
+  "groceries": 127.4,
+  "restaurant": 94.8,
+  "purchasingPower": 89.8
+ },
+ {
+  "country": "Uzbekistan",
+  "code": "UZ",
+  "colRent": 20.6,
+  "col": 27.3,
+  "rent": 12.2,
+  "groceries": 30.1,
+  "restaurant": 23,
+  "purchasingPower": 47.8
+ },
+ {
+  "country": "Venezuela",
+  "code": "VE",
+  "colRent": 24,
+  "col": 37.7,
+  "rent": 7.1,
+  "groceries": 42.2,
+  "restaurant": 40.7,
+  "purchasingPower": 17.4
+ },
+ {
+  "country": "Vietnam",
+  "code": "VN",
+  "colRent": 19.1,
+  "col": 26.4,
+  "rent": 9.9,
+  "groceries": 31.8,
+  "restaurant": 15.6,
+  "purchasingPower": 42.5
+ },
+ {
+  "country": "Yemen",
+  "code": "YE",
+  "colRent": 32,
+  "col": 53.1,
+  "rent": 5.9,
+  "groceries": 64.7,
+  "restaurant": 38.2,
+  "purchasingPower": 18.2
+ },
+ {
+  "country": "Zambia",
+  "code": "ZM",
+  "colRent": 22,
+  "col": 29.9,
+  "rent": 12.2,
+  "groceries": 30.7,
+  "restaurant": 23.1,
+  "purchasingPower": 24.7
+ },
+ {
+  "country": "Zimbabwe",
+  "code": "ZW",
+  "colRent": 24.2,
+  "col": 35.9,
+  "rent": 9.6,
+  "groceries": 35,
+  "restaurant": 33.8,
+  "purchasingPower": 27.6
+ }
+]

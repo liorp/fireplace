@@ -1,24 +1,21 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-html {
-  height: 100vh;
-  width: 100vw;
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
 }
 
-body {
-  margin: 0;
-  font-family: "Open Sans", sans-serif, -apple-system, BlinkMacSystemFont,
-    "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans",
-    "Droid Sans", "Helvetica Neue", sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  height: 100%;
-  width: 100%;
+/* svgMap's tooltip is always light, so pin its text colors instead of
+   inheriting daisyUI's (which goes white-on-white in dark mode). */
+.svgMap-tooltip {
+  color: #111;
+}
+.svgMap-tooltip .svgMap-tooltip-title {
+  color: #111;
+  font-weight: 700;
 }
 
-#root {
-  height: 100%;
-  width: 100%;
+.svgMap-map-wrapper {
+  background: transparent;
+}
+.svgMap-map-image {
+  cursor: grab;
 }
