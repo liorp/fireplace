@@ -1,10 +1,18 @@
 @import "tailwindcss";
-@plugin "daisyui" {
-  themes: light --default, dark --prefersdark;
+
+@theme {
+  --color-ember: #f97316;
+  --color-yes: #16a34a;
+  --color-close: #f59e0b;
+  --color-nope: #64748b;
+}
+
+html {
+  color-scheme: light dark;
 }
 
 /* svgMap's tooltip is always light, so pin its text colors instead of
-   inheriting daisyUI's (which goes white-on-white in dark mode). */
+   inheriting the page's (which goes white-on-white in dark mode). */
 .svgMap-tooltip {
   color: #111;
 }
